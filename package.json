@@ -1,0 +1,8 @@
+{
+  "name": "dsh-zig-oracle",
+  "version": "0.1.0",
+  "main": "dist/index.js",
+  "cordis": { "name": "zig-oracle" },
+  "dependencies": { "@deepseek-ai/cordis": "^4.0.1" },
+  "devDependencies": { "typescript": "^5.7.0", "@types/node": "^22.0.0" }
+}
